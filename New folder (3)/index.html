@@ -1,0 +1,506 @@
+<!doctype html>
+<html class="bg-gradient-to-r from-green-900 to-mist-700">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <style>
+      a {
+        transition: 0.3s;
+      }
+
+      a:hover,
+      a.active {
+        color: #7ec88c;
+        box-shadow: inset 0 1px 1px rgb(173, 143, 143);
+        padding: 5px;
+      }
+      .aaa {
+        width: 30vw;
+        border-radius: 100%;
+        box-shadow: 0 0 20px #59f475;
+        border: 2px solid #9da09b;
+        animation: floatImage 4s ease-in-out infinite;
+      }
+
+      @keyframes floatImage {
+        0% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-2.4rem);
+        }
+        100% {
+          transform: translateY(0);
+        }
+      }
+    </style>
+    <title>SiverDev</title>
+  </head>
+  <body>
+    <header class="w-screen bg-teal-800 fixed top-0 left-0 z-50 shadow-lg">
+      <div
+        class="max-w-6xl mx-auto flex items-center justify-between h-16 px-4"
+      >
+        <h1 class="text-cyan-200 font-bold font-serif">SivarDev.</h1>
+
+        <nav
+          id="desktop-nav"
+          class="hidden md:flex items-center text-white font-bold"
+        >
+          <a class="mx-3" href="#home">Home</a>
+          <a class="mx-3" href="#about">About</a>
+          <a class="mx-3" href="#services">Services</a>
+          <a class="mx-3" href="#skill">Skills</a>
+          <a class="mx-3" href="#projects">Projects</a>
+          <a class="mx-3 mr-2" href="#contact">Contact</a>
+        </nav>
+
+        <button
+          id="menu-btn"
+          class="md:hidden p-2 rounded text-white focus:outline-none focus:ring-2 focus:ring-cyan-200"
+          aria-controls="mobile-menu"
+          aria-expanded="false"
+          aria-label="Toggle menu"
+        >
+          <svg
+            class="w-6 h-6"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M4 6h16M4 12h16M4 18h16"
+            ></path>
+          </svg>
+        </button>
+      </div>
+
+      <nav id="mobile-menu" class="md:hidden hidden bg-teal-700">
+        <div class="flex flex-col px-4 py-3 text-white font-bold">
+          <a class="py-2 border-b border-teal-600" href="#home">Home</a>
+          <a class="py-2 border-b border-teal-600" href="#about">About</a>
+          <a class="py-2 border-b border-teal-600" href="#services">Services</a>
+          <a class="py-2 border-b border-teal-600" href="#skill">Skills</a>
+          <a class="py-2 border-b border-teal-600" href="#projects">Projects</a>
+          <a class="py-2" href="#contact">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <section id="home" class="text-white font-semibold flex flex-col pt-20">
+      <h1 class="pt-4 text-2xl pb-2 ml-2">Hello, It's Me</h1>
+      <h1 class="text-4xl ml-2">Sivar Wshyar</h1>
+      <h3 class="pt-4 text-2xl pb-2 ml-2">
+        And I'm a <span class="multiple-text text-sky-400"></span>
+      </h3>
+
+      <div class="w-[600px]">
+        <p class="mt-10 ml-3">
+          I build scalable web applications with a focus on functionality and
+          user experience. From interactive frontends to robust backends.
+        </p>
+      </div>
+
+      <img
+        class="aaa w-[300px] h-auto rounded-[200px] mt-10 mx-auto shadow-lg lg:w-[200px]"
+        src="siv.jpg"
+        alt="Sivar"
+      />
+    </section>
+
+    <section
+      id="about"
+      class="about mt-40 mb-20 text-white font-mono text-center flex flex-col"
+    >
+      <h1 class="text-3xl">About <span class="text-cyan-400">me </span></h1>
+
+      <div class="w-screen h-auto mx-auto">
+        <p class="my-10 mx-20">
+          I am a passionate Software Engineer currently in my 3rd year at the
+          University of Raparin. Beyond my studies, I have specialized in the
+          MERN Stack (MongoDB, Express, React, Node.js) and PostgreSQL. I don't
+          just write code; I solve real-world problems. I am eager to join a
+          dynamic team where I can contribute to innovative projects and grow my
+          technical expertise.
+        </p>
+        <a
+          href="#contact"
+          class="btn bg-sky-500 p-2 rounded-3xl text-blue-950 shadow-xl drop-shadow-[0_0_10px_cyan] hover:text-white hover:bg-blue-950 hover:drop-shadow-none"
+        >
+          Let's Talk!
+        </a>
+      </div>
+    </section>
+
+    <section
+      id="services"
+      class="about mt-40 mb-20 text-white font-mono text-center"
+    >
+      <h1 class="text-3xl mb-10">
+        My <span class="text-cyan-400">Services</span>
+      </h1>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 px-6">
+        <div
+          class="bg-gradient-to-r from-lime-700 to-gray-900 p-6 rounded-lg shadow-lg transform transition duration-300 hover:scale-105 hover:shadow-cyan-500/50"
+        >
+          <h1 class="text-5xl mb-4">🌐</h1>
+          <h2 class="text-xl font-bold mb-2">Frontend Dev</h2>
+          <p class="text-sm">
+            Building responsive, accessible, pixel‑perfect UIs with HTML, CSS,
+            and modern libraries.
+          </p>
+        </div>
+
+        <div
+          class="bg-gradient-to-r from-lime-800 to-gray-900 p-6 rounded-lg shadow-lg transform transition duration-300 hover:scale-105 hover:shadow-cyan-500/50"
+        >
+          <h1 class="text-5xl mb-4">💻</h1>
+          <h2 class="text-xl font-bold mb-2">Backend Dev</h2>
+          <p class="text-sm">
+            Creating robust APIs, managing databases, and ensuring server‑side
+            security.
+          </p>
+        </div>
+
+        <div
+          class="bg-gradient-to-r from-lime-800 to-gray-900 p-6 rounded-lg shadow-lg transform transition duration-300 hover:scale-105 hover:shadow-cyan-500/50 md:col-span-2"
+        >
+          <h1 class="text-5xl mb-4">🔥</h1>
+          <h2 class="text-xl font-bold mb-2">UI/UX Design</h2>
+          <p class="text-sm">
+            Designing intuitive layouts and prototypes that prioritize user
+            experience.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section
+      id="skill"
+      class="skills mt-40 mb-20 text-white font-mono text-center"
+      id="skills"
+    >
+      <h2 class="text-3xl mb-10">
+        Technical <span class="text-cyan-400">Skills</span>
+      </h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 px-6">
+        <div
+          class="bg-gradient-to-r from-gray-800 to-gray-900 p-6 rounded-lg shadow-lg transform transition duration-300 hover:scale-105 hover:shadow-cyan-500/50"
+        >
+          <div class="flex justify-center mb-4 w-[100px] h-auto mx-auto">
+            <img
+              src="images/React .png"
+              alt="React JS"
+              class="bg-sky-500 p-2 rounded-3xl text-blue-950 shadow-xl drop-shadow-[0_0_10px_cyan] hover:text-white hover:bg-blue-950 hover:drop-shadow-none w-20 h-16"
+            />
+          </div>
+          <h4 class="text-xl font-bold mb-2">React JS</h4>
+          <p class="text-sm">
+            Expert in building responsive and interactive UIs with hooks, state
+            management, and reusable components.
+          </p>
+        </div>
+
+        <div
+          class="bg-gradient-to-r from-gray-800 to-gray-900 p-6 rounded-lg shadow-lg transform transition duration-300 hover:scale-105 hover:shadow-cyan-500/50"
+        >
+          <div class="flex justify-center mb-4 w-[100px] h-auto mx-auto">
+            <img
+              src="images/OIP (2).webp"
+              alt="Node JS"
+              class="bg-sky-500 p-2 rounded-3xl text-blue-950 shadow-xl drop-shadow-[0_0_10px_cyan] hover:text-white hover:bg-blue-950 hover:drop-shadow-none w-36 h-auto"
+            />
+          </div>
+          <h4 class="text-xl font-bold mb-2 w-[100px] h-auto mx-auto">
+            Node JS
+          </h4>
+          <p class="text-sm">
+            Skilled in developing scalable server‑side apps, REST APIs, and
+            microservices with asynchronous programming.
+          </p>
+        </div>
+
+        <div
+          class="bg-gradient-to-r from-gray-800 to-gray-900 p-6 rounded-lg shadow-lg transform transition duration-300 hover:scale-105 hover:shadow-cyan-500/50 md:col-span-2"
+        >
+          <div class="flex justify-center mb-4">
+            <img
+              src="images/OIP (3).webp"
+              alt="Express JS"
+              class="h-20 bg-sky-500 p-2 rounded-3xl text-blue-950 shadow-xl drop-shadow-[0_0_10px_cyan] hover:text-white hover:bg-blue-950 hover:drop-shadow-none"
+            />
+          </div>
+          <h4 class="text-xl font-bold mb-2">Express JS</h4>
+          <p class="text-sm">
+            Proficient in middleware integration, routing, and error handling
+            for fast, minimalist web APIs.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="mt-40 mb-20 text-white font-mono">
+      <h2 class="text-3xl text-center mb-10">
+        Professional <span class="text-cyan-400">Projects</span>
+      </h2>
+
+      <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-8">
+        <!-- Project Card 1 (top-left) -->
+        <article class="relative group rounded-xl overflow-hidden">
+          <div
+            class="absolute inset-0 bg-gradient-to-r from-cyan-500 to-blue-500 opacity-40 blur-lg group-hover:opacity-80 transition-opacity duration-300"
+          ></div>
+
+          <div
+            class="relative bg-gray-900 rounded-xl p-6 flex flex-col md:flex-row items-center gap-6 transform transition-transform duration-300 group-hover:scale-102"
+          >
+            <div
+              class="w-full md:w-40 h-60 flex-shrink-0 rounded-lg overflow-hidden border-2 border-cyan-400"
+            >
+              <img
+                src="images/sc.png"
+                alt="School Accounting System screenshot"
+                class="w-full h-full object-cover"
+                loading="lazy"
+              />
+            </div>
+
+            <div class="text-left">
+              <h3 class="text-xl font-bold mb-2">School Accounting System</h3>
+              <p class="text-sm text-gray-300 mb-3">
+                Manages student fees, expenses and financial reports with
+                role-based access, multi-branch support, and exportable ledgers.
+              </p>
+
+              <ul class="text-xs text-gray-400 space-y-1">
+                <li>
+                  <strong class="text-gray-200">Tech</strong> React; Node.js;
+                  PostgreSQL
+                </li>
+                <li>
+                  <strong class="text-gray-200">Features</strong> Fee
+                  management; Reports; Role-based permissions
+                </li>
+                <li>
+                  <strong class="text-gray-200">Status</strong> Production
+                </li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="relative group rounded-xl overflow-hidden">
+          <div
+            class="absolute inset-0 bg-gradient-to-r from-purple-500 to-pink-500 opacity-40 blur-lg group-hover:opacity-80 transition-opacity duration-300"
+          ></div>
+
+          <div
+            class="relative bg-gray-900 rounded-xl p-6 flex flex-col md:flex-row items-center gap-6 transform transition-transform duration-300 group-hover:scale-102"
+          >
+            <div
+              class="w-full md:w-40 h-50 flex-shrink-0 rounded-lg overflow-hidden border-2 border-pink-400"
+            >
+              <img
+                src="images/wher.png"
+                alt="Warehouse POS screenshot"
+                class="w-full h-full object-cover"
+                loading="lazy"
+              />
+            </div>
+
+            <div class="text-left">
+              <h3 class="text-xl font-bold mb-2">
+                Warehouse Management System
+              </h3>
+              <p class="text-sm text-gray-300 mb-3">
+                Full POS and inventory solution with provider management,
+                real-time stock, and financial dashboards for large operations.
+              </p>
+
+              <ul class="text-xs text-gray-400 space-y-1">
+                <li>
+                  <strong class="text-gray-200">Tech</strong> Vue; Express;
+                  MongoDB
+                </li>
+                <li>
+                  <strong class="text-gray-200">Features</strong> POS;
+                  Inventory; Profit reports
+                </li>
+                <li><strong class="text-gray-200">Status</strong> Active</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article
+          class="relative group md:col-span-2 rounded-xl overflow-hidden"
+        >
+          <div
+            class="absolute inset-0 bg-gradient-to-r from-green-400 to-teal-500 opacity-40 blur-lg group-hover:opacity-90 transition-opacity duration-300"
+          ></div>
+
+          <div
+            class="relative bg-gray-900 rounded-xl p-6 grid grid-cols-1 lg:grid-cols-3 gap-6 items-start transform transition-transform duration-300 group-hover:scale-102"
+          >
+            <div
+              class="col-span-1 lg:col-span-1 rounded-lg overflow-hidden border-2 border-green-300"
+            >
+              <img
+                src="images/ph.png"
+                alt="Pharmacy Management System screenshot"
+                class="w-full h-72 object-cover"
+                loading="lazy"
+              />
+            </div>
+
+            <div class="col-span-1 lg:col-span-2">
+              <div class="flex items-start justify-between">
+                <h3 class="text-2xl font-bold mb-2">
+                  Pharmacy Management System
+                </h3>
+                <span
+                  class="text-xs text-gray-300 px-3 py-1 rounded-full bg-gray-800/50"
+                  >Enterprise</span
+                >
+              </div>
+
+              <p class="text-sm text-gray-300 mb-4">
+                Streamlines medicine stock, prescriptions, sales and supplier
+                workflows. Includes batch tracking, expiry alerts, multi-store
+                sync, and detailed financial analytics for pharmacies and
+                clinics.
+              </p>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
+                <div>
+                  <p class="text-xs text-gray-400">
+                    <strong class="text-gray-200">Role</strong> System
+                    Administrator
+                  </p>
+                  <p class="text-xs text-gray-400">
+                    <strong class="text-gray-200">Modules</strong> Inventory;
+                    Sales; Reports; Accounting
+                  </p>
+                </div>
+                <div>
+                  <p class="text-xs text-gray-400">
+                    <strong class="text-gray-200">Integrations</strong> Payment
+                    gateways; SMS; Barcode scanners
+                  </p>
+                  <p class="text-xs text-gray-400">
+                    <strong class="text-gray-200">Highlights</strong> Real-time
+                    profit; Role-based access; Multi-branch
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section
+      id="contact"
+      class="about mt-40 mb-20 text-white font-mono text-center"
+    >
+      <h1 class="text-3xl mb-10">
+        My <span class="text-cyan-400">Contacts</span>
+      </h1>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 px-6">
+        <div
+          class="bg-gradient-to-r from-lime-700 to-gray-900 p-6 rounded-lg shadow-lg transform transition duration-300 hover:scale-105 hover:shadow-cyan-500/50"
+        >
+          <h1 class="text-5xl mb-4">📧</h1>
+          <h2 class="text-xl font-bold mb-3">Email</h2>
+          <p class="text-xl font-bold mb-6">sivarwshyar1982@gmail.com</p>
+          <a
+            href="mailto:sivarwshyar1982@gmail.com"
+            class="btn bg-sky-500 p-2 rounded-3xl text-blue-950 shadow-xl drop-shadow-[0_0_10px_cyan] hover:text-white hover:bg-blue-950 hover:drop-shadow-none"
+          >
+            Send Email !
+          </a>
+        </div>
+        <div
+          class="bg-gradient-to-r from-lime-800 to-gray-900 p-6 rounded-lg shadow-lg transform transition duration-300 hover:scale-105 hover:shadow-cyan-500/50"
+        >
+          <h1 class="text-5xl mb-4">📞</h1>
+          <h2 class="text-xl font-bold mb-2">WhatsApp</h2>
+          <p class="text-sm font-bold mb-6">+964771 599 8880</p>
+          <a
+            href="https://wa.me/9647715998880"
+            target="_blank"
+            class="btn bg-sky-500 p-2 rounded-3xl text-blue-950 shadow-xl drop-shadow-[0_0_10px_cyan] hover:text-white hover:bg-blue-950 hover:drop-shadow-none"
+            >Message</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <footer
+      class="flex items-center justify-between px-6 py-4 text-white bg-gray-800"
+    >
+      <p class="text-sm">
+        © 2026 by <span class="font-semibold">SivarDev</span> | All Rights
+        Reserved.
+      </p>
+
+      <button
+        onclick="window.scrollTo({ top: 0, behavior: 'smooth' })"
+        class="bg-blue-950 hover:bg-blue-900 text-black p-2 rounded shadow-md text-lg"
+      >
+        ⬆️
+      </button>
+    </footer>
+
+    <script>
+      const btn = document.getElementById("menu-btn");
+      const menu = document.getElementById("mobile-menu");
+
+      btn.addEventListener("click", () => {
+        const isOpen = !menu.classList.contains("hidden");
+        menu.classList.toggle("hidden");
+        btn.setAttribute("aria-expanded", String(!isOpen));
+      });
+
+      // Optional: close menu when clicking a link (improves UX)
+      menu.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+          menu.classList.add("hidden");
+          btn.setAttribute("aria-expanded", "false");
+        });
+      });
+      const typed = new Typed(".multiple-text", {
+        strings: [
+          "Frontend Developer",
+          "Backend Developer",
+          "Full Stack Engineer",
+        ],
+        typeSpeed: 100,
+        backSpeed: 100,
+        backDelay: 1000,
+        loop: true,
+      });
+      document.querySelectorAll('nav a[href^="#"]').forEach((link) => {
+        link.addEventListener("click", function (e) {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute("href"));
+          target.scrollIntoView({
+            behavior: "smooth",
+          });
+        });
+      });
+    </script>
+  </body>
+</html>
